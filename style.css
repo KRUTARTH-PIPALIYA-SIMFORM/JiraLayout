@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+#top-header{
+    height: 4rem;
+    width: 100vw;
+    background-color: blue;
+}
+
+#main-wrapper{
+    display: flex;
+
+    #nav-section{
+        height: calc(100vh - 4rem);
+        width: 22rem;
+        background-color: aquamarine;
+    }
+
+    main{
+        height: calc(100vh - 4rem);
+        width: 100%;
+        background-color: blueviolet;
+    }
+}
