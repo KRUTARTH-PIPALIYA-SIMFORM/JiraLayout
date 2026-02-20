@@ -1,108 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jira clone">
-    <meta name="keywords" content="HTML, CSS, Jira">
-    <meta name="author" content="Krutarth Pipaliya">
-    <link rel="stylesheet" href="style.css">
-    <title>Jira</title>
-</head>
-<body>
-    <header id="top-header">
-        <div id="top-header-left">
-            <div id="top-header-left-hamburger">
-                <svg>
-                    <use href="assets/sprite.svg#header-nav-hamburger" />
-                </svg>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Jira clone" />
+        <meta name="keywords" content="HTML, CSS, Jira" />
+        <meta name="author" content="Krutarth Pipaliya" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Jira</title>
+    </head>
+    <body>
+        <header id="top-header">
+            <div id="top-header-left">
+                <div id="top-header-left-hamburger">
+                    <svg>
+                        <use href="assets/sprite.svg#header-nav-hamburger" />
+                    </svg>
+                </div>
+                <div id="top-header-left-logo">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jira_Logo.svg/120px-Jira_Logo.svg.png?20230123125334"
+                        alt="Logo not available"
+                    />
+                </div>
+
+                <nav id="top-header-nav">
+                    <ul id="top-header-nav-list">
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Your work
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Projects
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Filter
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Dashboards
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Teams
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Plans
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Apps
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button id="top-header-left-create-button">Create</button>
             </div>
-            <div id="top-header-left-logo">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jira_Logo.svg/120px-Jira_Logo.svg.png?20230123125334" alt="Logo not available">
+            <div id="top-header-right">
+                <nav id="top-header-menus"></nav>
             </div>
-                
-            <nav id="top-header-nav">
-                <ul id="top-header-nav-list">
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Your work
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                        
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Projects
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Filter
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Dashboards 
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Teams
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Plans
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="top-header-nav-list-item">
-                        <a class="top-header-nav-link" href="xz.com">
-                            Apps
-                            <svg>
-                                <use href="assets/sprite.svg#dropdown"/>
-                            </svg>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-            <button id="top-header-left-create-button">
-                Create
-            </button>
+        </header>
+
+        <div id="main-wrapper">
+            <aside id="nav-section"></aside>
+            <main></main>
         </div>
-        <div id="top-header-right">
-            <nav id="top-header-menus">
-
-            </nav>
-        </div>
-
-
-        
-    </header>
-    
-    <div id="main-wrapper">
-        <aside id="nav-section">
-
-        </aside>
-        <main>
-            
-        </main>
-    </div>
-</body>
+    </body>
 </html>

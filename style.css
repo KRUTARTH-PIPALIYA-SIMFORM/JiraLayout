@@ -1,19 +1,18 @@
-:root{
-    --color-svg-color: #44546F;
-    --color-background-blue: #0C66E4;
-    --color-font-gray: #717D92;
+:root {
+    --color-svg-color: #44546f;
+    --color-background-blue: #0c66e4;
+    --color-font-gray: #717d92;
     --padding-medium: 1rem;
 }
 
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
     font-family: sans-serif;
 }
 
-
-#top-header{
+#top-header {
     height: 4rem;
     width: 100vw;
     display: flex;
@@ -21,36 +20,35 @@
     padding: var(--padding-medium);
     border: 2px solid var(--color-font-gray);
 
-    #top-header-left{
+    #top-header-left {
         display: flex;
         align-items: center;
-        
-        #top-header-left-hamburger > svg{
+
+        #top-header-left-hamburger > svg {
             width: 2rem;
             height: 2rem;
             color: var(--color-svg-color);
         }
-        #top-header-left-logo{
+        #top-header-left-logo {
             margin: auto 1.5rem;
-            img{
+            img {
                 height: 1.75rem;
-                
             }
         }
-        #top-header-nav{
-            #top-header-nav-list{
+        #top-header-nav {
+            #top-header-nav-list {
                 display: flex;
                 align-items: center;
                 list-style: none;
-                .top-header-nav-list-item{
+                .top-header-nav-list-item {
                     height: 100%;
                     padding: 1.1rem 0.5rem;
                     display: flex;
                     align-items: center;
-                    .top-header-nav-link{
+                    .top-header-nav-link {
                         text-decoration: none;
                         color: var(--color-font-gray);
-                        svg{
+                        svg {
                             color: var(--color-svg-color);
                             margin: 1rem, 0.25rem;
                             height: 1rem;
@@ -58,32 +56,32 @@
                         }
                     }
                 }
-                .top-header-nav-list-item:hover{
+                .top-header-nav-list-item:hover {
                     border-bottom: 5px solid var(--color-background-blue);
                 }
             }
         }
-        #top-header-left-create-button{
+        #top-header-left-create-button {
             background-color: var(--color-background-blue);
             color: white;
             padding: 0.5rem 0.75rem;
-            border:none;
+            border: none;
             border-radius: 0.2rem;
             margin: 1rem;
         }
     }
 }
 
-#main-wrapper{
+#main-wrapper {
     display: flex;
 
-    #nav-section{
+    #nav-section {
         height: calc(100vh - 4rem);
         width: 22rem;
         background-color: aquamarine;
     }
 
-    main{
+    main {
         height: calc(100vh - 4rem);
         width: 100%;
         background-color: blueviolet;
