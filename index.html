@@ -24,7 +24,7 @@
                     />
                 </div>
 
-                <nav id="top-header-nav">
+                <nav id="top-header-nav" aria-label="global-navigation">
                     <ul id="top-header-nav-list">
                         <li class="top-header-nav-list-item">
                             <a class="top-header-nav-link" href="xz.com">
@@ -99,7 +99,7 @@
                     </svg>
                 </a>
 
-                <nav id="top-header-menus">
+                <nav id="top-header-menus" aria-label="global-menus">
                     <ul id="top-header-menus-list">
                         <li class="top-header-menus-item">
                             <a href="xz.com">
@@ -152,7 +152,7 @@
                 <section id="planning">
                     <h5>PLANNING</h5>
 
-                    <nav id="nav-planning">
+                    <nav id="nav-planning" aria-label="sidebar-nav">
                         <div id="planning-dropdown">
                             <h5>
                                 Lunar Rover
@@ -218,7 +218,7 @@
                 </section>
                 <section id="development">
                     <h5>DEVELOPMENT</h5>
-                    <nav id="nav-develpoement">
+                    <nav id="nav-develpoement" aria-label="sidebar-nav">
                         <ul class="aside-nav-list">
                             <li class="aside-nav-list-item">
                                 <a href="xz.com">
@@ -255,7 +255,7 @@
                 </section>
                 <section id="operations">
                     <h5>OPERATIONS</h5>
-                    <nav id="nav-operations">
+                    <nav id="nav-operations" aria-label="sidebar-nav">
                         <ul class="aside-nav-list">
                             <li class="aside-nav-list-item">
                                 <a href="xz.com">
@@ -291,7 +291,7 @@
                     </nav>
                 </section>
                 <section id="options">
-                    <nav id="nav-options">
+                    <nav id="nav-options" aria-label="sidebar-nav">
                         <ul class="aside-nav-list">
                             <li class="aside-nav-list-item">
                                 <a href="xz.com">
@@ -326,12 +326,8 @@
             <main>
                 <section id="main-top-section">
                     <div id="main-top-section-heading">
-                        <h5>
-                            Projects / Beyond Gravity
-                        </h5>
-                        <h3>
-                            Board
-                        </h3>
+                        <h5>Projects / Beyond Gravity</h5>
+                        <h3>Board</h3>
                     </div>
                     <div id="main-top-section-menus">
                         <ul id="main-top-section-menus-list">
@@ -352,35 +348,95 @@
                             <li class="main-top-section-menus-list-item">
                                 <a href="xz.com">
                                     <svg>
-                                        <use href="assets/sprite.svg#shrink-diagonal" />
+                                        <use
+                                            href="assets/sprite.svg#shrink-diagonal"
+                                        />
                                     </svg>
                                 </a>
                             </li>
                             <li class="main-top-section-menus-list-item">
                                 <a href="xz.com">
                                     <svg>
-                                        <use href="assets/sprite.svg#three-dots" />
+                                        <use
+                                            href="assets/sprite.svg#three-dots"
+                                        />
                                     </svg>
                                 </a>
                             </li>
                         </ul>
                     </div>
                     <div id="main-top-section-filter">
-                        <search id="task-search">
-                            <input type="text" />
-                            <svg>
-                                <use href="assets/sprite.svg#search-icon" />
-                            </svg>
-                        </search>
-                        <div id="users-pfp">
-                            <img src="https://tr.rbxcdn.com/180DAY-a5173f248b9b4a841ac4dc98af9f53c6/420/420/FaceAccessory/Webp/noFilter" alt="pfp">
-                            <img src="https://avatarfiles.alphacoders.com/742/thumb-1920-7420.jpg" alt="pfp">
-                            <img src="https://tr.rbxcdn.com/180DAY-9b02689974d599597462130a5d03579a/420/420/FaceAccessory/Png/noFilter" alt="pfp">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSom5TH7lFTVl2m-yRqIaYgPIUScGWFlWwyzg&s" alt="pfp">
+                        <div id="main-top-section-filter-left">
+                            <search id="task-search">
+                                <input type="text" />
+                                <svg>
+                                    <use href="assets/sprite.svg#search-icon" />
+                                </svg>
+                            </search>
+                            <div id="users-pfp">
+                                <img
+                                    src="https://tr.rbxcdn.com/180DAY-a5173f248b9b4a841ac4dc98af9f53c6/420/420/FaceAccessory/Webp/noFilter"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://avatarfiles.alphacoders.com/742/thumb-1920-7420.jpg"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://tr.rbxcdn.com/180DAY-9b02689974d599597462130a5d03579a/420/420/FaceAccessory/Png/noFilter"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSom5TH7lFTVl2m-yRqIaYgPIUScGWFlWwyzg&s"
+                                    alt="pfp"
+                                />
+                            </div>
+
+                            <div id="select-epic-type">
+                                <div>
+                                    Epic
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#dropdown"
+                                        />
+                                    </svg>
+                                </div>
+                                <div>
+                                    Type
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#dropdown"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="main-top-section-filter-right">
+                            <div>
+                                <p>GROUP BY</p>
+                            </div>
+                            <button>
+                                None
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </button>
+                            <button>
+                                <svg>
+                                    <use href="assets/sprite.svg#insights" />
+                                </svg>
+                                Insights
+                            </button>
+                            <button>
+                                <svg>
+                                    <use href="assets/sprite.svg#settings" />
+                                </svg>
+                                View Settings
+                            </button>
                         </div>
                     </div>
                 </section>
-
             </main>
         </div>
     </body>

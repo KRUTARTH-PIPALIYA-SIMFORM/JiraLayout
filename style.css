@@ -3,6 +3,7 @@
     --color-background-blue: #0c66e4;
     --color-font-gray: #717d92;
     --color-border: #DDE0E5;
+    --color-button-bg: #F0F1F4;
     --padding-medium: 1rem;
     --padding-small: 0.5rem;
     --padding-high: 1.5rem;
@@ -150,7 +151,9 @@ body {
         width: 22rem;
         overflow-y: auto;
         border-right: 1px solid var(--color-font-gray);
+        
         section {
+
             h5 {
                 margin: var(--padding-small);
                 padding: var(--padding-small) var(--padding-medium);
@@ -236,12 +239,13 @@ body {
     main {
         height: calc(100vh - 4rem);
         width: 100%;
-        padding: var(--padding-medium) var(--padding-high) 0 var(--padding-high);
+        padding: var(--padding-medium) 2rem 0 2rem;
 
         #main-top-section{
-
+            height: 9rem;
             #main-top-section-heading{
-                
+                margin-bottom: 1rem;
+
                 h5{
                     font-weight: normal;
                 }
@@ -252,6 +256,7 @@ body {
             }
 
             #main-top-section-menus{
+                margin-bottom: 1rem;
 
                 #main-top-section-menus-list{
                     list-style: none;
@@ -274,49 +279,88 @@ body {
             }
 
             #main-top-section-filter{
+                margin-bottom: 1rem;
                 display: flex;
-                gap: 1rem;
+                justify-content: space-between;
+                align-items: center;
+                #main-top-section-filter-left{
 
-
-                #task-search{
-                    height: 2.5rem;
-                    width: 10rem;
-                    max-width: 15rem;
                     display: flex;
-                    align-items: center;
-                    border: 2px solid var(--color-border);
-                    border-radius: 0.25rem;
+                    gap: 1rem;
 
-                    input{
-                        max-width: 8rem;
-                        flex-grow: 1;
-                        border: none;
+                    #task-search{
+                        height: 2.5rem;
+                        width: 10rem;
+                        max-width: 15rem;
+                        display: flex;
+                        align-items: center;
+                        border: 2px solid var(--color-border);
+                        border-radius: 0.25rem;
+
+                        input{
+                            max-width: 8rem;
+                            flex-grow: 1;
+                            border: none;
+                        }
+
+                        input:focus {
+                            outline: none;
+                        }
+
+                        svg {
+                            color: var(--color-svg-color);
+                            height: 1rem;
+                            width: 1rem;
+                        }
                     }
 
-                    input:focus {
-                        outline: none;
-                    }
-
-                    svg {
-                        color: var(--color-svg-color);
-                        height: 1rem;
-                        width: 1rem;
-                    }
-                }
-
-                #users-pfp{
-                    display: flex;
-                    align-items: center;
-                    transform: rotate(180deg);
-                    img{
+                    #users-pfp{
+                        display: flex;
+                        align-items: center;
                         transform: rotate(180deg);
-                        margin: -2.5px;
-                        height: 2rem;
-                        width: 2rem;
-                        outline: 2px solid white;
-                        border-radius: 50%;
+
+                        img{
+                            transform: rotate(180deg);
+                            margin: -2.5px;
+                            height: 2rem;
+                            width: 2rem;
+                            outline: 2px solid white;
+                            border-radius: 50%;
+                        }
+                    }
+
+                    #select-epic-type{
+                        display: flex;
+                        align-items: center;
+                        gap: 1rem;
+                        
+                        svg{
+                            height: 1rem;
+                            width: 1rem;
+                        }
                     }
                 }
+                
+                #main-top-section-filter-right{
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+
+                    button{
+                        display: flex;
+                        align-items: center;
+                        padding:0.5rem 1rem;
+                        background-color: var(--color-button-bg);
+                        border: none;
+                        border-radius: 0.2rem;
+                        svg{
+                            margin: 0rem 0.5rem 0rem 0rem;
+                            height: 1rem;
+                            width: 1rem;
+                        }
+                    }
+                }
+                
             }
         }
     }
