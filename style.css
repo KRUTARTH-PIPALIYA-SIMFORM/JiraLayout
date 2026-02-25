@@ -368,7 +368,7 @@ body {
                 
             }
         }
-
+         
         #main-tasks{
             display: flex;
             justify-content: space-between;
@@ -440,6 +440,10 @@ body {
     }
 }
 
+.filter{
+    display: none;
+}
+
 @media (max-width: 1260px) {
     #top-header {
         #top-header-right {
@@ -459,6 +463,25 @@ body {
                     width: 1.5rem;
                     height: 1.5rem;
                 }
+            }
+        }
+    }
+    
+    #main-wrapper main #main-top-section #main-top-section-filter{
+        
+        #main-top-section-filter-left #select-epic-type{
+            .filter-button{
+                display: none;
+            }
+        }
+    
+        #main-top-section-filter-right{ 
+            
+            .filter-button{
+                display: none;
+            }
+            .filter{
+                display: block;
             }
         }
     }
