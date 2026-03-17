@@ -364,8 +364,8 @@ body {
 
         #main-tasks {
             display: flex;
-            justify-content: space-between;
             flex: 1;
+            gap: 1.5rem;
             overflow-x: scroll;
 
             div > ul {
