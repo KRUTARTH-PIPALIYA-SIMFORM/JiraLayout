@@ -1,15 +1,2132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jira clone">
-    <meta name="keywords" content="HTML, CSS, Jira">
-    <meta name="author" content="Krutarth Pipaliya">
-    <link rel="stylesheet" href="style.css">
-    <title>Jira</title>
-</head>
-<body>
-    
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Jira clone" />
+        <meta name="keywords" content="HTML, CSS, Jira" />
+        <meta name="author" content="Krutarth Pipaliya" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Jira</title>
+    </head>
+    <body>
+        <header id="top-header">
+            <div id="top-header-left">
+                <div id="top-header-left-hamburger" tabindex="0">
+                    <svg>
+                        <use href="assets/sprite.svg#header-nav-hamburger" />
+                    </svg>
+                </div>
+                <div id="top-header-left-logo">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jira_Logo.svg/120px-Jira_Logo.svg.png?20230123125334"
+                        alt="Logo not available"
+                    />
+                </div>
+
+                <nav id="top-header-nav" aria-label="global-navigation">
+                    <ul id="top-header-nav-list">
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Your work
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Projects
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Filter
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Dashboards
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Teams
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Plans
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-nav-list-item">
+                            <a class="top-header-nav-link" href="xz.com">
+                                Apps
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button id="top-header-left-create-button">Create</button>
+            </div>
+            <div id="top-header-right">
+                <search id="global-search">
+                    <svg>
+                        <use href="assets/sprite.svg#search-icon" />
+                    </svg>
+                    <input type="text" placeholder="Search" />
+                </search>
+                <a id="hamburger-responsive" href="xz.com">
+                    <svg>
+                        <use href="assets/sprite.svg#hamburger-responsive" />
+                    </svg>
+                </a>
+
+                <nav id="top-header-menus" aria-label="global-menus">
+                    <ul id="top-header-menus-list">
+                        <li class="top-header-menus-item">
+                            <a href="xz.com">
+                                <svg>
+                                    <use
+                                        href="assets/sprite.svg#notification"
+                                    />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-menus-item">
+                            <a href="xz.com">
+                                <svg>
+                                    <use href="assets/sprite.svg#help-icon" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-menus-item">
+                            <a href="xz.com">
+                                <svg>
+                                    <use href="assets/sprite.svg#settings" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="top-header-menus-item">
+                            <a href="xz.com">
+                                <svg>
+                                    <use
+                                        href="assets/sprite.svg#profile-picture"
+                                    />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div id="main-wrapper">
+            <!-- Aside section -->
+            <aside id="nav-section">
+                <section id="project">
+                    <svg>
+                        <use href="assets/sprite.svg#kanban-board" />
+                    </svg>
+                    <div id="project-wrapper">
+                        <h4 id="project-header">Beyond Gravity</h4>
+                        <p id="project-caption">Software project</p>
+                    </div>
+                </section>
+                <section id="planning">
+                    <h5>PLANNING</h5>
+
+                    <nav id="nav-planning" aria-label="sidebar-nav">
+                        <div id="planning-dropdown">
+                            <h5>
+                                Lunar Rover
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </h5>
+                            <p>Board</p>
+                        </div>
+                        <ul class="aside-nav-list">
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Timeline
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    kanban Board
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Reports
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Issues
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Conponents
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+                <section id="development">
+                    <h5>DEVELOPMENT</h5>
+                    <nav id="nav-develpoement" aria-label="sidebar-nav">
+                        <ul class="aside-nav-list">
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Code
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Security
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Releases
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+                <section id="operations">
+                    <h5>OPERATIONS</h5>
+                    <nav id="nav-operations" aria-label="sidebar-nav">
+                        <ul class="aside-nav-list">
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Deployments
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Incidents
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    On-call
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+                <section id="options">
+                    <nav id="nav-options" aria-label="sidebar-nav">
+                        <ul class="aside-nav-list">
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Pages
+                                </a>
+                            </li>
+                            <li class="aside-nav-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#kanban-board"
+                                        />
+                                    </svg>
+                                    Add shortcut
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+                <section id="details-prompt">
+                    <p>
+                        You're in a company-managed project
+                        <a href="xz.com"> Learn More </a>
+                    </p>
+                </section>
+            </aside>
+            <main>
+                <section id="main-top-section">
+                    <div id="main-top-section-heading">
+                        <h5>Projects / Beyond Gravity</h5>
+                        <h3>Board</h3>
+                    </div>
+                    <div id="main-top-section-menus">
+                        <ul id="main-top-section-menus-list">
+                            <li class="main-top-section-menus-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use href="assets/sprite.svg#flash" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="main-top-section-menus-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use href="assets/sprite.svg#star" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="main-top-section-menus-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#shrink-diagonal"
+                                        />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="main-top-section-menus-list-item">
+                                <a href="xz.com">
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#three-dots"
+                                        />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="main-top-section-filter">
+                        <div id="main-top-section-filter-left">
+                            <search id="task-search">
+                                <input type="text" />
+                                <svg>
+                                    <use href="assets/sprite.svg#search-icon" />
+                                </svg>
+                            </search>
+                            <div class="task-search-icon">
+                                <svg>
+                                    <use href="assets/sprite.svg#search-icon" />
+                                </svg>
+                            </div>
+                            <div id="users-pfp">
+                                <img
+                                    src="https://tr.rbxcdn.com/180DAY-a5173f248b9b4a841ac4dc98af9f53c6/420/420/FaceAccessory/Webp/noFilter"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://avatarfiles.alphacoders.com/742/thumb-1920-7420.jpg"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://tr.rbxcdn.com/180DAY-9b02689974d599597462130a5d03579a/420/420/FaceAccessory/Png/noFilter"
+                                    alt="pfp"
+                                />
+                                <img
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSom5TH7lFTVl2m-yRqIaYgPIUScGWFlWwyzg&s"
+                                    alt="pfp"
+                                />
+                            </div>
+
+                            <div id="select-epic-type">
+                                <div class="filter-button">
+                                    Epic
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#dropdown"
+                                        />
+                                    </svg>
+                                </div>
+                                <div class="filter-button">
+                                    Type
+                                    <svg>
+                                        <use
+                                            href="assets/sprite.svg#dropdown"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="main-top-section-filter-right">
+                            <div class="filter-button">
+                                <p>GROUP BY</p>
+                            </div>
+                            <button class="filter-button">
+                                None
+                                <svg>
+                                    <use href="assets/sprite.svg#dropdown" />
+                                </svg>
+                            </button>
+                            <button class="filter-button">
+                                <svg>
+                                    <use href="assets/sprite.svg#insights" />
+                                </svg>
+                                Insights
+                            </button>
+                            <button class="filter-button">
+                                <svg>
+                                    <use href="assets/sprite.svg#settings" />
+                                </svg>
+                                View Settings
+                            </button>
+                            <button class="filter filter-button">
+                                <svg>
+                                    <use href="assets/sprite.svg#filter" />
+                                </svg>
+                                Filter
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="main-tasks">
+                    <div class="task-list-wrapper" id="todo">
+                        <h5>TO DO</h5>
+                        <ul class="task-list">
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="task-list-wrapper" id="todo">
+                        <h5>TO DO</h5>
+                        <ul class="task-list">
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="task-list-wrapper" id="todo">
+                        <h5>TO DO</h5>
+                        <ul class="task-list">
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="task-list-wrapper" id="todo">
+                        <h5>TO DO</h5>
+                        <ul class="task-list">
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+
+                            <li class="task">
+                                <a class="task-link">
+                                    <article class="task-card">
+                                        <h4 class="task-title">
+                                            Optimize experience for mobile-web
+                                        </h4>
+                                        <div class="task-category BILLING">
+                                            BILLING
+                                        </div>
+                                        <div class="task-tags">
+                                            <div class="task-ticket">
+                                                <svg>
+                                                    <use
+                                                        href="assets/sprite.svg#check"
+                                                    />
+                                                </svg>
+                                                <p>NUC-344</p>
+                                            </div>
+                                            <ul class="task-tags-list">
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#branch"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#merge"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                                <li class="tag">
+                                                    <svg>
+                                                        <use
+                                                            href="assets/sprite.svg#profile-picture"
+                                                        />
+                                                    </svg>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </body>
 </html>
