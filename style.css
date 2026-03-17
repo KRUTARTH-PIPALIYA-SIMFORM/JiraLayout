@@ -44,6 +44,7 @@ body {
 
         #top-header-left-logo {
             margin: auto 1.5rem;
+
             img {
                 height: 1.75rem;
             }
@@ -231,6 +232,7 @@ body {
             border-top: 1px solid var(--color-svg-color);
             border-bottom: 1px solid var(--color-svg-color);
         }
+
         #details-prompt {
             margin: var(--padding-small);
             padding: var(--padding-small) var(--padding-medium);
@@ -246,6 +248,7 @@ body {
 
         #main-top-section {
             height: 9rem;
+
             #main-top-section-heading {
                 h5 {
                     font-weight: normal;
@@ -268,6 +271,7 @@ body {
                     .main-top-section-menus-list-item {
                         a {
                             text-decoration: none;
+
                             svg {
                                 height: 1rem;
                                 width: 1rem;
@@ -283,9 +287,23 @@ body {
                 display: flex;
                 justify-content: space-between;
                 align-items: center;
+
                 #main-top-section-filter-left {
                     display: flex;
                     gap: 1rem;
+
+                    .task-search-icon {
+                        align-self: center;
+
+                        svg {
+                            height: 1rem;
+                            width: 1rem;
+                        }
+
+                        @media (min-width: 458px) {
+                            display: none;
+                        }
+                    }
 
                     #task-search {
                         height: 2.5rem;
@@ -310,6 +328,10 @@ body {
                             color: var(--color-svg-color);
                             height: 1rem;
                             width: 1rem;
+                        }
+
+                        @media (max-width: 458px) {
+                            display: none;
                         }
                     }
 
@@ -352,6 +374,7 @@ body {
                         background-color: var(--color-button-bg);
                         border: none;
                         border-radius: 0.2rem;
+
                         svg {
                             margin: 0rem 0.5rem 0rem 0rem;
                             height: 1rem;
@@ -403,6 +426,7 @@ body {
                                     font-weight: normal;
                                     color: black;
                                 }
+
                                 .task-tags {
                                     display: flex;
                                     justify-content: space-between;
@@ -469,6 +493,7 @@ body {
             .filter-button {
                 display: none;
             }
+
             .filter {
                 display: block;
             }
